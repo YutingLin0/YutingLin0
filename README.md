@@ -45,7 +45,7 @@ I helped design and implement core UI components, contributed to UX decisions, a
 ## 📬 Contact Me
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/yuting-lin-201100358)  
-- 🌐 [Portfolio](https://yutinglinn.cargo.site)  
-- 📧 linyt@bu.edu  
+- 🌐 [Portfolio](https://www.yutinglin.me)  
+- 📧 linyuting2238@gmail.com
 
 Thanks for visiting my profile!
