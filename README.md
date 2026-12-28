@@ -35,8 +35,7 @@ I helped design and implement core UI components, contributed to UX decisions, a
 
 ## 🌱 Activities & Interests
 
-- 💻 Member of [Break Through Tech](https://breakthroughtech.org/), supporting women and non-binary students in tech  
-- 📦 Former BU Housing mailroom assistant  
+- 💻 Member of [Break Through Tech](https://breakthroughtech.org/), supporting women and non-binary students in tech   
 - 🎨 Passionate about motion design, interactive systems, and experimenting with new materials in art and tech  
 - 🎮 Curious about the design of games and immersive digital experiences  
 
